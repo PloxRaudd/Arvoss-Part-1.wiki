@@ -1,4 +1,4 @@
-### _Arvoss: The Eternal Icon_
+# _Arvoss: The Eternal Icon_
 
 ## Project phases:
 1. Planning, alpha build graphics, and initial system construction
