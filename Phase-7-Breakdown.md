@@ -6,3 +6,6 @@ sides of what's going on.  Oho, that's brilliant, actually.  Love it.)
 * Testing of the story and other interactions will take place in order to make sure that not only will there be no errors in sequence, but to ensure
 that nothing else glitches out in between.
 * At this point in the game's development, it will have officially hit beta testing, as long as nothing critical wigs out.
+
+* Additional Note:  Cutscene development will also be taking place in this phase.  Cutscenes will be styled in comic-panel form, like Phantasy
+Star 4 did.  Still my favorite classic JRPG.
