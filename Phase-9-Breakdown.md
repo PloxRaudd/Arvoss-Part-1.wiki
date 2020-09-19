@@ -4,4 +4,4 @@
 (and "Hell", damn good typo to be had) once and for all.
 * Additionally, see if it's possible to hook up some people who use either Mac or Ubuntu(or an Ubuntu fork) and have them test the project
 as well, for the sake of being able to export it across multiple OS types.  Developer will personally test the game in Manjaro to ensure
-that Arch doesn't cause any headaches for being different from Ubuntu.
+that Arch doesn't cause any headaches for being different from Ubuntu.  (read:  It shouldn't, but just to be sure.)
